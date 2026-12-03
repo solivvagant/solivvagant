@@ -25,5 +25,5 @@ $$
 <a href="https://decomytree.net/t/pdsrvgyw">
   <img width="130" src="https://github.com/user-attachments/assets/f8edb671-80f9-4ec3-9d9f-07643c1853e6" alt="" />
 </a>
-<img src="./deco.svg" width="100" />
+<img src="./chritsmas.svg" width="100" />
 </p>

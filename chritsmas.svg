@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="110">
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="110">
   <defs>
     <linearGradient id="g">
       <stop offset="0%">
@@ -24,8 +24,8 @@
     font-size="24"
     font-style="italic"
     fill="url(#g)">
-    <tspan x="5" dy="0">deco</tspan>
-    <tspan x="5" dy="32">my</tspan>
+    <tspan x="5" dy="0">my</tspan>
+    <tspan x="5" dy="32">christmas</tspan>
     <tspan x="5" dy="32">tree</tspan>
   </text>
 </svg>

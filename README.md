@@ -21,10 +21,4 @@ $$
 
 <p align="center">
 <img width="94" height="116" alt="pony-town-afk-dance-1-b-blinking-toy135-2x" src="https://github.com/user-attachments/assets/1d014a0a-9b60-44d9-b23f-b358dfc5abd4" /> <img width="160" height="116" alt="image" src="https://github.com/user-attachments/assets/8b83d696-5a59-4506-b851-3cead7ec11cd" />
-  <img width="94" height="116" alt="pony-town-afk-dance-1-b-blinking-toy135-2x" src="https://github.com/user-attachments/assets/1d014a0a-9b60-44d9-b23f-b358dfc5abd4" />
-
-<a href="https://decomytree.net/t/pdsrvgyw">
-  <img width="160" height="116" alt="christmas" src="<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/be1aa7e0-70a5-4a96-960e-ac6296adf739" />
-" />
-</a>
 </p>

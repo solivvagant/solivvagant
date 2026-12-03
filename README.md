@@ -29,5 +29,5 @@ $$
 <a href="https://mywishtree.link/t/JLM25CYA">
   <img width="100" src="https://github.com/user-attachments/assets/87c4710f-4c32-4a35-8428-39e8daaf4293" alt="" />
 </a>
-<img src="./chritsmas.svg" width="100" />
+<img src="./christmas.svg" width="100" />
 </p>

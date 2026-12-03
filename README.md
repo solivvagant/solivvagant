@@ -23,6 +23,6 @@ $$
 <img width="94" height="116" alt="pony-town-afk-dance-1-b-blinking-toy135-2x" src="https://github.com/user-attachments/assets/1d014a0a-9b60-44d9-b23f-b358dfc5abd4" /> <img width="160" height="116" alt="image" src="https://github.com/user-attachments/assets/8b83d696-5a59-4506-b851-3cead7ec11cd" />
   
 <a href="https://decomytree.net/t/pdsrvgyw">
-  <img width="160" src="(https://github.com/user-attachments/assets/f8edb671-80f9-4ec3-9d9f-07643c1853e6)" alt="" />
+  <img width="160" src="https://github.com/user-attachments/assets/f8edb671-80f9-4ec3-9d9f-07643c1853e6" alt="" />
 </a>
 </p>

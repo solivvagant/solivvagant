@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="105">
+  <defs>
+    <linearGradient id="g">
+      <stop offset="0%">
+        <animate attributeName="stop-color"
+          values="#39765B;#D9B95F;#B99ACB;#E8A09C;#39765B"
+          dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%">
+        <animate attributeName="stop-color"
+          values="#D9B95F;#B99ACB;#E8A09C;#39765B;#D9B95F"
+          dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%">
+        <animate attributeName="stop-color"
+          values="#B99ACB;#E8A09C;#39765B;#D9B95F;#B99ACB"
+          dur="7s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+
+  <text x="5" y="25"
+    font-family="Georgia, serif"
+    font-size="24"
+    font-style="italic"
+    fill="url(#g)">
+    <tspan x="5" dy="0">deco</tspan>
+    <tspan x="5" dy="32">my</tspan>
+    <tspan x="5" dy="32">tree</tspan>
+  </text>
+</svg>

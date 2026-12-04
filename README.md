@@ -27,7 +27,7 @@ $$
 </a>
 
 <a href="https://mywishtree.link/t/JLM25CYA">
-  <img width="100" src="https://github.com/user-attachments/assets/87c4710f-4c32-4a35-8428-39e8daaf4293" alt="" />
+  <img width="130" src="https://github.com/user-attachments/assets/e2162d9e-6920-4f06-956e-2400735cd6c3" alt="" />
 </a>
 <img src="./christmas.svg" width="100" />
 </p>

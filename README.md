@@ -25,7 +25,6 @@ $$
 <a href="https://www.wolvesville.com/">
   <img width="160" height="116" src="https://github.com/user-attachments/assets/8b83d696-5a59-4506-b851-3cead7ec11cd" alt="" />
 </a>
-<img width="40" alt="image" src="https://github.com/user-attachments/assets/b628cb4f-9bc7-4127-9cac-16436c40ac72" />
 <a href="https://colormytree.me/2026/01M8ZV9BE2F6PKPK4E91FMMFSF">
   <img width="100" src="https://github.com/user-attachments/assets/39ceb12c-a7d9-4436-b064-27fcbde68b98" alt="" />
 </a>
